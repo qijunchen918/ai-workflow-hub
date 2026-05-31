@@ -1,0 +1,14 @@
+# AI Workflow Hub 配置
+
+ai:
+  provider: openai
+  api_key: your-api-key-here
+  model: gpt-4o-mini
+
+sources:
+  wechat:
+    enabled: true
+  bilibili:
+    enabled: true
+  zhihu:
+    enabled: false
